@@ -1,11 +1,11 @@
 /*
  * LeetCode Problem #2076: Process Restricted Friend Requests
  * URL: https://leetcode.com/problems/process-restricted-friend-requests/
- * Solution #1 (java)
+ * Solution #1 (Java)
  * Status: Accepted
- * Runtime: 10 ms
- * Memory: 47.1 MB
- * Submission Date: 2026-11-29 05:10:49 UTC
+ * Runtime: 10
+ * Memory: 47080000
+ * Submission Date: 2026-11-29 05:10:41 UTC
  * Submission ID: 2205585238
  */
 
