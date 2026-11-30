@@ -1,11 +1,11 @@
 /*
  * LeetCode Problem #1357: Apply Discount Every n Orders
  * URL: https://leetcode.com/problems/apply-discount-every-n-orders/
- * Solution #1 (java)
+ * Solution #1 (Java)
  * Status: Accepted
- * Runtime: 126 ms
- * Memory: 85.7 MB
- * Submission Date: 2026-11-30 05:21:34 UTC
+ * Runtime: 126
+ * Memory: 85656000
+ * Submission Date: 2026-11-30 05:21:23 UTC
  * Submission ID: 2206210674
  */
 
