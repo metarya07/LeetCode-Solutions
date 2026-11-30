@@ -3,11 +3,11 @@
 <div align="center">
 
 [![LeetCode Profile](https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Metarya/)
-[![Total Solved](https://img.shields.io/badge/Problems%20Solved-168-blue?style=for-the-badge&logo=codeforces)](./problems)
-[![Total Submissions](https://img.shields.io/badge/Total%20Solutions-252-brightgreen?style=for-the-badge)](./problems)
+[![Total Solved](https://img.shields.io/badge/Problems%20Solved-169-blue?style=for-the-badge&logo=codeforces)](./problems)
+[![Total Submissions](https://img.shields.io/badge/Total%20Solutions-253-brightgreen?style=for-the-badge)](./problems)
 
 [![Easy](https://img.shields.io/badge/Easy-58-28a745?style=flat-square)]()
-[![Medium](https://img.shields.io/badge/Medium-76-ffc107?style=flat-square)]()
+[![Medium](https://img.shields.io/badge/Medium-77-ffc107?style=flat-square)]()
 [![Hard](https://img.shields.io/badge/Hard-34-dc3545?style=flat-square)]()
 [![Automated Sync](https://img.shields.io/badge/Instant%20Sync-Active-success?style=flat-square&logo=githubactions&logoColor=white)]()
 
@@ -83,6 +83,7 @@ An automated repository synchronizing all my LeetCode submissions with real-time
 | 1254 | [Number of Closed Islands](./problems/1254-number-of-closed-islands) | 🟡 Medium | [`solution_1.java`](./problems/1254-number-of-closed-islands/solution_1.java), [`solution_2.java`](./problems/1254-number-of-closed-islands/solution_2.java) |
 | 1267 | [Count Servers that Communicate](./problems/1267-count-servers-that-communicate) | 🟡 Medium | [`solution_1.java`](./problems/1267-count-servers-that-communicate/solution_1.java) |
 | 1352 | [Product of the Last K Numbers](./problems/1352-product-of-the-last-k-numbers) | 🟡 Medium | [`solution_1.java`](./problems/1352-product-of-the-last-k-numbers/solution_1.java) |
+| 1357 | [Apply Discount Every n Orders](./problems/1357-apply-discount-every-n-orders) | 🟡 Medium | [`solution_1.java`](./problems/1357-apply-discount-every-n-orders/solution_1.java) |
 | 1365 | [How Many Numbers Are Smaller Than the Current Number](./problems/1365-how-many-numbers-are-smaller-than-the-current-number) | 🟢 Easy | [`solution_1.java`](./problems/1365-how-many-numbers-are-smaller-than-the-current-number/solution_1.java), [`solution_2.java`](./problems/1365-how-many-numbers-are-smaller-than-the-current-number/solution_2.java) |
 | 1385 | [Find the Distance Value Between Two Arrays](./problems/1385-find-the-distance-value-between-two-arrays) | 🟢 Easy | [`solution_1.java`](./problems/1385-find-the-distance-value-between-two-arrays/solution_1.java) |
 | 1386 | [Cinema Seat Allocation](./problems/1386-cinema-seat-allocation) | 🟡 Medium | [`solution_1.java`](./problems/1386-cinema-seat-allocation/solution_1.java), [`solution_2.java`](./problems/1386-cinema-seat-allocation/solution_2.java) |
@@ -198,7 +199,6 @@ An automated repository synchronizing all my LeetCode submissions with real-time
 | 4015 | [Weighted Sum of a Tree](./problems/4015-weighted-sum-of-a-tree) | 🟡 Medium | [`solution_1.java`](./problems/4015-weighted-sum-of-a-tree/solution_1.java) |
 | 4016 | [Maximum Area of Two Non-Overlapping Square Submatrices](./problems/4016-maximum-area-of-two-non-overlapping-square-submatrices) | 🟡 Medium | [`solution_1.java`](./problems/4016-maximum-area-of-two-non-overlapping-square-submatrices/solution_1.java) |
 | 4017 | [Peaks in Array II](./problems/4017-peaks-in-array-ii) | 🔴 Hard | [`solution_1.java`](./problems/4017-peaks-in-array-ii/solution_1.java) |
-
 ---
 
 <div align="center">
