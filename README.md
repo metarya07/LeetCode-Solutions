@@ -3,11 +3,11 @@
 <div align="center">
 
 [![LeetCode Profile](https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Metarya/)
-[![Total Solved](https://img.shields.io/badge/Problems%20Solved-169-blue?style=for-the-badge&logo=codeforces)](./problems)
-[![Total Submissions](https://img.shields.io/badge/Total%20Solutions-253-brightgreen?style=for-the-badge)](./problems)
+[![Total Solved](https://img.shields.io/badge/Problems%20Solved-170-blue?style=for-the-badge&logo=codeforces)](./problems)
+[![Total Submissions](https://img.shields.io/badge/Total%20Solutions-254-brightgreen?style=for-the-badge)](./problems)
 
 [![Easy](https://img.shields.io/badge/Easy-58-28a745?style=flat-square)]()
-[![Medium](https://img.shields.io/badge/Medium-77-ffc107?style=flat-square)]()
+[![Medium](https://img.shields.io/badge/Medium-78-ffc107?style=flat-square)]()
 [![Hard](https://img.shields.io/badge/Hard-34-dc3545?style=flat-square)]()
 [![Automated Sync](https://img.shields.io/badge/Instant%20Sync-Active-success?style=flat-square&logo=githubactions&logoColor=white)]()
 
@@ -80,6 +80,7 @@ An automated repository synchronizing all my LeetCode submissions with real-time
 | 1111 | [Maximum Nesting Depth of Two Valid Parentheses Strings](./problems/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) | 🟡 Medium | [`solution_1.java`](./problems/1111-maximum-nesting-depth-of-two-valid-parentheses-strings/solution_1.java), [`solution_2.java`](./problems/1111-maximum-nesting-depth-of-two-valid-parentheses-strings/solution_2.java) |
 | 1140 | [Stone Game II](./problems/1140-stone-game-ii) | 🟡 Medium | [`solution_1.java`](./problems/1140-stone-game-ii/solution_1.java), [`solution_2.java`](./problems/1140-stone-game-ii/solution_2.java) |
 | 1190 | [Reverse Substrings Between Each Pair of Parentheses](./problems/1190-reverse-substrings-between-each-pair-of-parentheses) | 🟡 Medium | [`solution_1.java`](./problems/1190-reverse-substrings-between-each-pair-of-parentheses/solution_1.java), [`solution_2.java`](./problems/1190-reverse-substrings-between-each-pair-of-parentheses/solution_2.java) |
+| 1201 | [Ugly Number III](./problems/1201-ugly-number-iii) | 🟡 Medium | [`solution_1.java`](./problems/1201-ugly-number-iii/solution_1.java) |
 | 1254 | [Number of Closed Islands](./problems/1254-number-of-closed-islands) | 🟡 Medium | [`solution_1.java`](./problems/1254-number-of-closed-islands/solution_1.java), [`solution_2.java`](./problems/1254-number-of-closed-islands/solution_2.java) |
 | 1267 | [Count Servers that Communicate](./problems/1267-count-servers-that-communicate) | 🟡 Medium | [`solution_1.java`](./problems/1267-count-servers-that-communicate/solution_1.java) |
 | 1352 | [Product of the Last K Numbers](./problems/1352-product-of-the-last-k-numbers) | 🟡 Medium | [`solution_1.java`](./problems/1352-product-of-the-last-k-numbers/solution_1.java) |
@@ -199,7 +200,6 @@ An automated repository synchronizing all my LeetCode submissions with real-time
 | 4015 | [Weighted Sum of a Tree](./problems/4015-weighted-sum-of-a-tree) | 🟡 Medium | [`solution_1.java`](./problems/4015-weighted-sum-of-a-tree/solution_1.java) |
 | 4016 | [Maximum Area of Two Non-Overlapping Square Submatrices](./problems/4016-maximum-area-of-two-non-overlapping-square-submatrices) | 🟡 Medium | [`solution_1.java`](./problems/4016-maximum-area-of-two-non-overlapping-square-submatrices/solution_1.java) |
 | 4017 | [Peaks in Array II](./problems/4017-peaks-in-array-ii) | 🔴 Hard | [`solution_1.java`](./problems/4017-peaks-in-array-ii/solution_1.java) |
-
 ---
 
 <div align="center">
