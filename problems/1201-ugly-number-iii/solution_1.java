@@ -1,11 +1,11 @@
 /*
  * LeetCode Problem #1201: Ugly Number III
  * URL: https://leetcode.com/problems/ugly-number-iii/
- * Solution #1 (java)
+ * Solution #1 (Java)
  * Status: Accepted
- * Runtime: 0 ms
- * Memory: 41.9 MB
- * Submission Date: 2026-12-01 02:39:07 UTC
+ * Runtime: 0
+ * Memory: 41892000
+ * Submission Date: 2026-12-01 02:39:03 UTC
  * Submission ID: 2206828249
  */
 
