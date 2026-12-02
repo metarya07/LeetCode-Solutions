@@ -4,7 +4,7 @@
 
 [![LeetCode Profile](https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Metarya/)
 [![Total Solved](https://img.shields.io/badge/Problems%20Solved-170-blue?style=for-the-badge&logo=codeforces)](./problems)
-[![Total Submissions](https://img.shields.io/badge/Total%20Solutions-254-brightgreen?style=for-the-badge)](./problems)
+[![Total Submissions](https://img.shields.io/badge/Total%20Solutions-255-brightgreen?style=for-the-badge)](./problems)
 
 [![Easy](https://img.shields.io/badge/Easy-58-28a745?style=flat-square)]()
 [![Medium](https://img.shields.io/badge/Medium-78-ffc107?style=flat-square)]()
@@ -140,7 +140,7 @@ An automated repository synchronizing all my LeetCode submissions with real-time
 | 2996 | [Smallest Missing Integer Greater Than Sequential Prefix Sum](./problems/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) | 🟢 Easy | [`solution_1.java`](./problems/2996-smallest-missing-integer-greater-than-sequential-prefix-sum/solution_1.java) |
 | 3014 | [Minimum Number of Pushes to Type Word I](./problems/3014-minimum-number-of-pushes-to-type-word-i) | 🟢 Easy | [`solution_1.java`](./problems/3014-minimum-number-of-pushes-to-type-word-i/solution_1.java) |
 | 3016 | [Minimum Number of Pushes to Type Word II](./problems/3016-minimum-number-of-pushes-to-type-word-ii) | 🟡 Medium | [`solution_1.java`](./problems/3016-minimum-number-of-pushes-to-type-word-ii/solution_1.java) |
-| 3041 | [Maximize Consecutive Elements in an Array After Modification](./problems/3041-maximize-consecutive-elements-in-an-array-after-modification) | 🔴 Hard | [`solution_1.java`](./problems/3041-maximize-consecutive-elements-in-an-array-after-modification/solution_1.java) |
+| 3041 | [Maximize Consecutive Elements in an Array After Modification](./problems/3041-maximize-consecutive-elements-in-an-array-after-modification) | 🔴 Hard | [`solution_1.java`](./problems/3041-maximize-consecutive-elements-in-an-array-after-modification/solution_1.java), [`solution_2.java`](./problems/3041-maximize-consecutive-elements-in-an-array-after-modification/solution_2.java) |
 | 3069 | [Distribute Elements Into Two Arrays I](./problems/3069-distribute-elements-into-two-arrays-i) | 🟢 Easy | [`solution_1.java`](./problems/3069-distribute-elements-into-two-arrays-i/solution_1.java), [`solution_2.java`](./problems/3069-distribute-elements-into-two-arrays-i/solution_2.java) |
 | 3090 | [Maximum Length Substring With Two Occurrences](./problems/3090-maximum-length-substring-with-two-occurrences) | 🟢 Easy | [`solution_1.java`](./problems/3090-maximum-length-substring-with-two-occurrences/solution_1.java) |
 | 3105 | [Longest Strictly Increasing or Strictly Decreasing Subarray](./problems/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) | 🟢 Easy | [`solution_1.java`](./problems/3105-longest-strictly-increasing-or-strictly-decreasing-subarray/solution_1.java), [`solution_2.java`](./problems/3105-longest-strictly-increasing-or-strictly-decreasing-subarray/solution_2.java) |
@@ -200,6 +200,7 @@ An automated repository synchronizing all my LeetCode submissions with real-time
 | 4015 | [Weighted Sum of a Tree](./problems/4015-weighted-sum-of-a-tree) | 🟡 Medium | [`solution_1.java`](./problems/4015-weighted-sum-of-a-tree/solution_1.java) |
 | 4016 | [Maximum Area of Two Non-Overlapping Square Submatrices](./problems/4016-maximum-area-of-two-non-overlapping-square-submatrices) | 🟡 Medium | [`solution_1.java`](./problems/4016-maximum-area-of-two-non-overlapping-square-submatrices/solution_1.java) |
 | 4017 | [Peaks in Array II](./problems/4017-peaks-in-array-ii) | 🔴 Hard | [`solution_1.java`](./problems/4017-peaks-in-array-ii/solution_1.java) |
+
 ---
 
 <div align="center">
