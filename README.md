@@ -3,12 +3,12 @@
 <div align="center">
 
 [![LeetCode Profile](https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Metarya/)
-[![Total Solved](https://img.shields.io/badge/Problems%20Solved-171-blue?style=for-the-badge&logo=codeforces)](./problems)
-[![Total Submissions](https://img.shields.io/badge/Total%20Solutions-256-brightgreen?style=for-the-badge)](./problems)
+[![Total Solved](https://img.shields.io/badge/Problems%20Solved-172-blue?style=for-the-badge&logo=codeforces)](./problems)
+[![Total Submissions](https://img.shields.io/badge/Total%20Solutions-257-brightgreen?style=for-the-badge)](./problems)
 
 [![Easy](https://img.shields.io/badge/Easy-58-28a745?style=flat-square)]()
 [![Medium](https://img.shields.io/badge/Medium-79-ffc107?style=flat-square)]()
-[![Hard](https://img.shields.io/badge/Hard-34-dc3545?style=flat-square)]()
+[![Hard](https://img.shields.io/badge/Hard-35-dc3545?style=flat-square)]()
 [![Automated Sync](https://img.shields.io/badge/Instant%20Sync-Active-success?style=flat-square&logo=githubactions&logoColor=white)]()
 
 An automated repository synchronizing all my LeetCode submissions with real-time browser push, multi-solution versioning, and authentic historical timestamps.
@@ -82,6 +82,7 @@ An automated repository synchronizing all my LeetCode submissions with real-time
 | 1190 | [Reverse Substrings Between Each Pair of Parentheses](./problems/1190-reverse-substrings-between-each-pair-of-parentheses) | 🟡 Medium | [`solution_1.java`](./problems/1190-reverse-substrings-between-each-pair-of-parentheses/solution_1.java), [`solution_2.java`](./problems/1190-reverse-substrings-between-each-pair-of-parentheses/solution_2.java) |
 | 1201 | [Ugly Number III](./problems/1201-ugly-number-iii) | 🟡 Medium | [`solution_1.java`](./problems/1201-ugly-number-iii/solution_1.java) |
 | 1202 | [Smallest String With Swaps](./problems/1202-smallest-string-with-swaps) | 🟡 Medium | [`solution_1.java`](./problems/1202-smallest-string-with-swaps/solution_1.java) |
+| 1203 | [Sort Items by Groups Respecting Dependencies](./problems/1203-sort-items-by-groups-respecting-dependencies) | 🔴 Hard | [`solution_1.java`](./problems/1203-sort-items-by-groups-respecting-dependencies/solution_1.java) |
 | 1254 | [Number of Closed Islands](./problems/1254-number-of-closed-islands) | 🟡 Medium | [`solution_1.java`](./problems/1254-number-of-closed-islands/solution_1.java), [`solution_2.java`](./problems/1254-number-of-closed-islands/solution_2.java) |
 | 1267 | [Count Servers that Communicate](./problems/1267-count-servers-that-communicate) | 🟡 Medium | [`solution_1.java`](./problems/1267-count-servers-that-communicate/solution_1.java) |
 | 1352 | [Product of the Last K Numbers](./problems/1352-product-of-the-last-k-numbers) | 🟡 Medium | [`solution_1.java`](./problems/1352-product-of-the-last-k-numbers/solution_1.java) |
