@@ -1,11 +1,11 @@
 /*
  * LeetCode Problem #3884: First Matching Character From Both Ends
  * URL: https://leetcode.com/problems/first-matching-character-from-both-ends/
- * Solution #1 (java)
+ * Solution #1 (Java)
  * Status: Accepted
- * Runtime: 1 ms
- * Memory: 42.8 MB
- * Submission Date: 2026-12-04 02:36:04 UTC
+ * Runtime: 1
+ * Memory: 42780000
+ * Submission Date: 2026-12-04 02:36:00 UTC
  * Submission ID: 2208994535
  */
 
