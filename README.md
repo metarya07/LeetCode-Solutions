@@ -3,11 +3,11 @@
 <div align="center">
 
 [![LeetCode Profile](https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Metarya/)
-[![Total Solved](https://img.shields.io/badge/Problems%20Solved-173-blue?style=for-the-badge&logo=codeforces)](./problems)
-[![Total Submissions](https://img.shields.io/badge/Total%20Solutions-258-brightgreen?style=for-the-badge)](./problems)
+[![Total Solved](https://img.shields.io/badge/Problems%20Solved-174-blue?style=for-the-badge&logo=codeforces)](./problems)
+[![Total Submissions](https://img.shields.io/badge/Total%20Solutions-259-brightgreen?style=for-the-badge)](./problems)
 
 [![Easy](https://img.shields.io/badge/Easy-59-28a745?style=flat-square)]()
-[![Medium](https://img.shields.io/badge/Medium-79-ffc107?style=flat-square)]()
+[![Medium](https://img.shields.io/badge/Medium-80-ffc107?style=flat-square)]()
 [![Hard](https://img.shields.io/badge/Hard-35-dc3545?style=flat-square)]()
 [![Automated Sync](https://img.shields.io/badge/Instant%20Sync-Active-success?style=flat-square&logo=githubactions&logoColor=white)]()
 
@@ -167,6 +167,7 @@ An automated repository synchronizing all my LeetCode submissions with real-time
 | 3525 | [Find X Value of Array II](./problems/3525-find-x-value-of-array-ii) | 🔴 Hard | [`solution_1.java`](./problems/3525-find-x-value-of-array-ii/solution_1.java) |
 | 3550 | [Smallest Index With Digit Sum Equal to Index](./problems/3550-smallest-index-with-digit-sum-equal-to-index) | 🟢 Easy | [`solution_1.java`](./problems/3550-smallest-index-with-digit-sum-equal-to-index/solution_1.java), [`solution_2.java`](./problems/3550-smallest-index-with-digit-sum-equal-to-index/solution_2.java), [`solution_3.java`](./problems/3550-smallest-index-with-digit-sum-equal-to-index/solution_3.java) |
 | 3551 | [Minimum Swaps to Sort by Digit Sum](./problems/3551-minimum-swaps-to-sort-by-digit-sum) | 🟡 Medium | [`solution_1.java`](./problems/3551-minimum-swaps-to-sort-by-digit-sum/solution_1.java) |
+| 3561 | [Resulting String After Adjacent Removals](./problems/3561-resulting-string-after-adjacent-removals) | 🟡 Medium | [`solution_1.java`](./problems/3561-resulting-string-after-adjacent-removals/solution_1.java) |
 | 3568 | [Minimum Moves to Clean the Classroom](./problems/3568-minimum-moves-to-clean-the-classroom) | 🟡 Medium | [`solution_1.java`](./problems/3568-minimum-moves-to-clean-the-classroom/solution_1.java) |
 | 3619 | [Count Islands With Total Value Divisible by K](./problems/3619-count-islands-with-total-value-divisible-by-k) | 🟡 Medium | [`solution_1.java`](./problems/3619-count-islands-with-total-value-divisible-by-k/solution_1.java) |
 | 3622 | [Check Divisibility by Digit Sum and Product](./problems/3622-check-divisibility-by-digit-sum-and-product) | 🟢 Easy | [`solution_1.java`](./problems/3622-check-divisibility-by-digit-sum-and-product/solution_1.java) |
@@ -203,7 +204,6 @@ An automated repository synchronizing all my LeetCode submissions with real-time
 | 4015 | [Weighted Sum of a Tree](./problems/4015-weighted-sum-of-a-tree) | 🟡 Medium | [`solution_1.java`](./problems/4015-weighted-sum-of-a-tree/solution_1.java) |
 | 4016 | [Maximum Area of Two Non-Overlapping Square Submatrices](./problems/4016-maximum-area-of-two-non-overlapping-square-submatrices) | 🟡 Medium | [`solution_1.java`](./problems/4016-maximum-area-of-two-non-overlapping-square-submatrices/solution_1.java) |
 | 4017 | [Peaks in Array II](./problems/4017-peaks-in-array-ii) | 🔴 Hard | [`solution_1.java`](./problems/4017-peaks-in-array-ii/solution_1.java) |
-
 ---
 
 <div align="center">
