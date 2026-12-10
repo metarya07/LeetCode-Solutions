@@ -8,3 +8,4 @@
 | # | File | Language | Runtime | Memory | Submitted At |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | 1 | [`solution_1.java`](./solution_1.java) | Java | 38 | 142264000 | 2026-12-10 01:00 |
+| 2 | [`solution_2.java`](./solution_2.java) | Java | 16 | 123844000 | 2026-12-10 01:00 |

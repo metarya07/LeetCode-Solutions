@@ -1,11 +1,11 @@
 /*
  * LeetCode Problem #2295: Replace Elements in an Array
  * URL: https://leetcode.com/problems/replace-elements-in-an-array/
- * Solution #2 (java)
+ * Solution #2 (Java)
  * Status: Accepted
- * Runtime: 16 ms
- * Memory: 123.8 MB
- * Submission Date: 2026-12-10 01:00:55 UTC
+ * Runtime: 16
+ * Memory: 123844000
+ * Submission Date: 2026-12-10 01:00:47 UTC
  * Submission ID: 2213531777
  */
 
