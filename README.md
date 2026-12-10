@@ -3,11 +3,11 @@
 <div align="center">
 
 [![LeetCode Profile](https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Metarya/)
-[![Total Solved](https://img.shields.io/badge/Problems%20Solved-178-blue?style=for-the-badge&logo=codeforces)](./problems)
-[![Total Submissions](https://img.shields.io/badge/Total%20Solutions-263-brightgreen?style=for-the-badge)](./problems)
+[![Total Solved](https://img.shields.io/badge/Problems%20Solved-179-blue?style=for-the-badge&logo=codeforces)](./problems)
+[![Total Submissions](https://img.shields.io/badge/Total%20Solutions-264-brightgreen?style=for-the-badge)](./problems)
 
 [![Easy](https://img.shields.io/badge/Easy-59-28a745?style=flat-square)]()
-[![Medium](https://img.shields.io/badge/Medium-82-ffc107?style=flat-square)]()
+[![Medium](https://img.shields.io/badge/Medium-83-ffc107?style=flat-square)]()
 [![Hard](https://img.shields.io/badge/Hard-37-dc3545?style=flat-square)]()
 [![Automated Sync](https://img.shields.io/badge/Instant%20Sync-Active-success?style=flat-square&logo=githubactions&logoColor=white)]()
 
@@ -128,6 +128,7 @@ An automated repository synchronizing all my LeetCode submissions with real-time
 | 2256 | [Minimum Average Difference](./problems/2256-minimum-average-difference) | 🟡 Medium | [`solution_1.java`](./problems/2256-minimum-average-difference/solution_1.java) |
 | 2265 | [Count Nodes Equal to Average of Subtree](./problems/2265-count-nodes-equal-to-average-of-subtree) | 🟡 Medium | [`solution_1.java`](./problems/2265-count-nodes-equal-to-average-of-subtree/solution_1.java), [`solution_2.java`](./problems/2265-count-nodes-equal-to-average-of-subtree/solution_2.java) |
 | 2267 | [Check if There Is a Valid Parentheses String Path](./problems/2267-check-if-there-is-a-valid-parentheses-string-path) | 🔴 Hard | [`solution_1.java`](./problems/2267-check-if-there-is-a-valid-parentheses-string-path/solution_1.java), [`solution_2.java`](./problems/2267-check-if-there-is-a-valid-parentheses-string-path/solution_2.java) |
+| 2295 | [Replace Elements in an Array](./problems/2295-replace-elements-in-an-array) | 🟡 Medium | [`solution_1.java`](./problems/2295-replace-elements-in-an-array/solution_1.java) |
 | 2301 | [Match Substring After Replacement](./problems/2301-match-substring-after-replacement) | 🔴 Hard | [`solution_1.java`](./problems/2301-match-substring-after-replacement/solution_1.java) |
 | 2333 | [Minimum Sum of Squared Difference](./problems/2333-minimum-sum-of-squared-difference) | 🟡 Medium | [`solution_1.java`](./problems/2333-minimum-sum-of-squared-difference/solution_1.java), [`solution_2.java`](./problems/2333-minimum-sum-of-squared-difference/solution_2.java) |
 | 2409 | [Count Days Spent Together](./problems/2409-count-days-spent-together) | 🟢 Easy | [`solution_1.java`](./problems/2409-count-days-spent-together/solution_1.java) |
