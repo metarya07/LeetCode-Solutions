@@ -3,11 +3,11 @@
 <div align="center">
 
 [![LeetCode Profile](https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Metarya/)
-[![Total Solved](https://img.shields.io/badge/Problems%20Solved-180-blue?style=for-the-badge&logo=codeforces)](./problems)
-[![Total Submissions](https://img.shields.io/badge/Total%20Solutions-266-brightgreen?style=for-the-badge)](./problems)
+[![Total Solved](https://img.shields.io/badge/Problems%20Solved-181-blue?style=for-the-badge&logo=codeforces)](./problems)
+[![Total Submissions](https://img.shields.io/badge/Total%20Solutions-267-brightgreen?style=for-the-badge)](./problems)
 
 [![Easy](https://img.shields.io/badge/Easy-59-28a745?style=flat-square)]()
-[![Medium](https://img.shields.io/badge/Medium-84-ffc107?style=flat-square)]()
+[![Medium](https://img.shields.io/badge/Medium-85-ffc107?style=flat-square)]()
 [![Hard](https://img.shields.io/badge/Hard-37-dc3545?style=flat-square)]()
 [![Automated Sync](https://img.shields.io/badge/Instant%20Sync-Active-success?style=flat-square&logo=githubactions&logoColor=white)]()
 
@@ -185,6 +185,7 @@ An automated repository synchronizing all my LeetCode submissions with real-time
 | 3723 | [Maximize Sum of Squares of Digits](./problems/3723-maximize-sum-of-squares-of-digits) | 🟡 Medium | [`solution_1.java`](./problems/3723-maximize-sum-of-squares-of-digits/solution_1.java), [`solution_2.java`](./problems/3723-maximize-sum-of-squares-of-digits/solution_2.java) |
 | 3727 | [Maximum Alternating Sum of Squares](./problems/3727-maximum-alternating-sum-of-squares) | 🟡 Medium | [`solution_1.java`](./problems/3727-maximum-alternating-sum-of-squares/solution_1.java), [`solution_2.java`](./problems/3727-maximum-alternating-sum-of-squares/solution_2.java) |
 | 3731 | [Find Missing Elements](./problems/3731-find-missing-elements) | 🟢 Easy | [`solution_1.java`](./problems/3731-find-missing-elements/solution_1.java) |
+| 3732 | [Maximum Product of Three Elements After One Replacement](./problems/3732-maximum-product-of-three-elements-after-one-replacement) | 🟡 Medium | [`solution_1.java`](./problems/3732-maximum-product-of-three-elements-after-one-replacement/solution_1.java) |
 | 3734 | [Lexicographically Smallest Palindromic Permutation Greater Than Target](./problems/3734-lexicographically-smallest-palindromic-permutation-greater-than-target) | 🔴 Hard | [`solution_1.java`](./problems/3734-lexicographically-smallest-palindromic-permutation-greater-than-target/solution_1.java), [`solution_2.java`](./problems/3734-lexicographically-smallest-palindromic-permutation-greater-than-target/solution_2.java), [`solution_3.java`](./problems/3734-lexicographically-smallest-palindromic-permutation-greater-than-target/solution_3.java) |
 | 3736 | [Minimum Moves to Equal Array Elements III](./problems/3736-minimum-moves-to-equal-array-elements-iii) | 🟢 Easy | [`solution_1.java`](./problems/3736-minimum-moves-to-equal-array-elements-iii/solution_1.java) |
 | 3789 | [Minimum Cost to Acquire Required Items](./problems/3789-minimum-cost-to-acquire-required-items) | 🟡 Medium | [`solution_1.java`](./problems/3789-minimum-cost-to-acquire-required-items/solution_1.java) |
