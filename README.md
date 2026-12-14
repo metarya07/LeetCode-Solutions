@@ -3,12 +3,12 @@
 <div align="center">
 
 [![LeetCode Profile](https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Metarya/)
-[![Total Solved](https://img.shields.io/badge/Problems%20Solved-182-blue?style=for-the-badge&logo=codeforces)](./problems)
-[![Total Submissions](https://img.shields.io/badge/Total%20Solutions-268-brightgreen?style=for-the-badge)](./problems)
+[![Total Solved](https://img.shields.io/badge/Problems%20Solved-183-blue?style=for-the-badge&logo=codeforces)](./problems)
+[![Total Submissions](https://img.shields.io/badge/Total%20Solutions-269-brightgreen?style=for-the-badge)](./problems)
 
 [![Easy](https://img.shields.io/badge/Easy-60-28a745?style=flat-square)]()
 [![Medium](https://img.shields.io/badge/Medium-85-ffc107?style=flat-square)]()
-[![Hard](https://img.shields.io/badge/Hard-37-dc3545?style=flat-square)]()
+[![Hard](https://img.shields.io/badge/Hard-38-dc3545?style=flat-square)]()
 [![Automated Sync](https://img.shields.io/badge/Instant%20Sync-Active-success?style=flat-square&logo=githubactions&logoColor=white)]()
 
 An automated repository synchronizing all my LeetCode submissions with real-time browser push, multi-solution versioning, and authentic historical timestamps.
@@ -120,6 +120,7 @@ An automated repository synchronizing all my LeetCode submissions with real-time
 | 2073 | [Time Needed to Buy Tickets](./problems/2073-time-needed-to-buy-tickets) | 🟢 Easy | [`solution_1.java`](./problems/2073-time-needed-to-buy-tickets/solution_1.java) |
 | 2076 | [Process Restricted Friend Requests](./problems/2076-process-restricted-friend-requests) | 🔴 Hard | [`solution_1.java`](./problems/2076-process-restricted-friend-requests/solution_1.java) |
 | 2086 | [Minimum Number of Food Buckets to Feed the Hamsters](./problems/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) | 🟡 Medium | [`solution_1.java`](./problems/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/solution_1.java) |
+| 2088 | [Count Fertile Pyramids in a Land](./problems/2088-count-fertile-pyramids-in-a-land) | 🔴 Hard | [`solution_1.java`](./problems/2088-count-fertile-pyramids-in-a-land/solution_1.java) |
 | 2089 | [Find Target Indices After Sorting Array](./problems/2089-find-target-indices-after-sorting-array) | 🟢 Easy | [`solution_1.java`](./problems/2089-find-target-indices-after-sorting-array/solution_1.java), [`solution_2.java`](./problems/2089-find-target-indices-after-sorting-array/solution_2.java) |
 | 2091 | [Removing Minimum and Maximum From Array](./problems/2091-removing-minimum-and-maximum-from-array) | 🟡 Medium | [`solution_1.java`](./problems/2091-removing-minimum-and-maximum-from-array/solution_1.java), [`solution_2.java`](./problems/2091-removing-minimum-and-maximum-from-array/solution_2.java) |
 | 2097 | [Valid Arrangement of Pairs](./problems/2097-valid-arrangement-of-pairs) | 🔴 Hard | [`solution_1.java`](./problems/2097-valid-arrangement-of-pairs/solution_1.java) |
