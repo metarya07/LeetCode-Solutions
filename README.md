@@ -3,11 +3,11 @@
 <div align="center">
 
 [![LeetCode Profile](https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Metarya/)
-[![Total Solved](https://img.shields.io/badge/Problems%20Solved-183-blue?style=for-the-badge&logo=codeforces)](./problems)
-[![Total Submissions](https://img.shields.io/badge/Total%20Solutions-269-brightgreen?style=for-the-badge)](./problems)
+[![Total Solved](https://img.shields.io/badge/Problems%20Solved-184-blue?style=for-the-badge&logo=codeforces)](./problems)
+[![Total Submissions](https://img.shields.io/badge/Total%20Solutions-270-brightgreen?style=for-the-badge)](./problems)
 
 [![Easy](https://img.shields.io/badge/Easy-60-28a745?style=flat-square)]()
-[![Medium](https://img.shields.io/badge/Medium-85-ffc107?style=flat-square)]()
+[![Medium](https://img.shields.io/badge/Medium-86-ffc107?style=flat-square)]()
 [![Hard](https://img.shields.io/badge/Hard-38-dc3545?style=flat-square)]()
 [![Automated Sync](https://img.shields.io/badge/Instant%20Sync-Active-success?style=flat-square&logo=githubactions&logoColor=white)]()
 
@@ -115,6 +115,7 @@ An automated repository synchronizing all my LeetCode submissions with real-time
 | 1920 | [Build Array from Permutation](./problems/1920-build-array-from-permutation) | 🟢 Easy | [`solution_1.java`](./problems/1920-build-array-from-permutation/solution_1.java) |
 | 1927 | [Sum Game](./problems/1927-sum-game) | 🟡 Medium | [`solution_1.java`](./problems/1927-sum-game/solution_1.java) |
 | 1929 | [Concatenation of Array](./problems/1929-concatenation-of-array) | 🟢 Easy | [`solution_1.java`](./problems/1929-concatenation-of-array/solution_1.java) |
+| 1992 | [Find All Groups of Farmland](./problems/1992-find-all-groups-of-farmland) | 🟡 Medium | [`solution_1.java`](./problems/1992-find-all-groups-of-farmland/solution_1.java) |
 | 2029 | [Stone Game IX](./problems/2029-stone-game-ix) | 🟡 Medium | [`solution_1.java`](./problems/2029-stone-game-ix/solution_1.java) |
 | 2058 | [Find the Minimum and Maximum Number of Nodes Between Critical Points](./problems/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points) | 🟡 Medium | [`solution_1.java`](./problems/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points/solution_1.java), [`solution_2.java`](./problems/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points/solution_2.java) |
 | 2073 | [Time Needed to Buy Tickets](./problems/2073-time-needed-to-buy-tickets) | 🟢 Easy | [`solution_1.java`](./problems/2073-time-needed-to-buy-tickets/solution_1.java) |
