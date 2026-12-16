@@ -3,11 +3,11 @@
 <div align="center">
 
 [![LeetCode Profile](https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Metarya/)
-[![Total Solved](https://img.shields.io/badge/Problems%20Solved-184-blue?style=for-the-badge&logo=codeforces)](./problems)
-[![Total Submissions](https://img.shields.io/badge/Total%20Solutions-271-brightgreen?style=for-the-badge)](./problems)
+[![Total Solved](https://img.shields.io/badge/Problems%20Solved-185-blue?style=for-the-badge&logo=codeforces)](./problems)
+[![Total Submissions](https://img.shields.io/badge/Total%20Solutions-272-brightgreen?style=for-the-badge)](./problems)
 
 [![Easy](https://img.shields.io/badge/Easy-60-28a745?style=flat-square)]()
-[![Medium](https://img.shields.io/badge/Medium-86-ffc107?style=flat-square)]()
+[![Medium](https://img.shields.io/badge/Medium-87-ffc107?style=flat-square)]()
 [![Hard](https://img.shields.io/badge/Hard-38-dc3545?style=flat-square)]()
 [![Automated Sync](https://img.shields.io/badge/Instant%20Sync-Active-success?style=flat-square&logo=githubactions&logoColor=white)]()
 
@@ -191,6 +191,7 @@ An automated repository synchronizing all my LeetCode submissions with real-time
 | 3732 | [Maximum Product of Three Elements After One Replacement](./problems/3732-maximum-product-of-three-elements-after-one-replacement) | 🟡 Medium | [`solution_1.java`](./problems/3732-maximum-product-of-three-elements-after-one-replacement/solution_1.java) |
 | 3734 | [Lexicographically Smallest Palindromic Permutation Greater Than Target](./problems/3734-lexicographically-smallest-palindromic-permutation-greater-than-target) | 🔴 Hard | [`solution_1.java`](./problems/3734-lexicographically-smallest-palindromic-permutation-greater-than-target/solution_1.java), [`solution_2.java`](./problems/3734-lexicographically-smallest-palindromic-permutation-greater-than-target/solution_2.java), [`solution_3.java`](./problems/3734-lexicographically-smallest-palindromic-permutation-greater-than-target/solution_3.java) |
 | 3736 | [Minimum Moves to Equal Array Elements III](./problems/3736-minimum-moves-to-equal-array-elements-iii) | 🟢 Easy | [`solution_1.java`](./problems/3736-minimum-moves-to-equal-array-elements-iii/solution_1.java) |
+| 3738 | [Longest Non-Decreasing Subarray After Replacing at Most One Element](./problems/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) | 🟡 Medium | [`solution_1.java`](./problems/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/solution_1.java) |
 | 3789 | [Minimum Cost to Acquire Required Items](./problems/3789-minimum-cost-to-acquire-required-items) | 🟡 Medium | [`solution_1.java`](./problems/3789-minimum-cost-to-acquire-required-items/solution_1.java) |
 | 3841 | [Palindromic Path Queries in a Tree](./problems/3841-palindromic-path-queries-in-a-tree) | 🔴 Hard | [`solution_1.java`](./problems/3841-palindromic-path-queries-in-a-tree/solution_1.java) |
 | 3863 | [Minimum Operations to Sort a String](./problems/3863-minimum-operations-to-sort-a-string) | 🟡 Medium | [`solution_1.java`](./problems/3863-minimum-operations-to-sort-a-string/solution_1.java), [`solution_2.java`](./problems/3863-minimum-operations-to-sort-a-string/solution_2.java) |
