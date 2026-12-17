@@ -3,11 +3,11 @@
 <div align="center">
 
 [![LeetCode Profile](https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Metarya/)
-[![Total Solved](https://img.shields.io/badge/Problems%20Solved-185-blue?style=for-the-badge&logo=codeforces)](./problems)
-[![Total Submissions](https://img.shields.io/badge/Total%20Solutions-272-brightgreen?style=for-the-badge)](./problems)
+[![Total Solved](https://img.shields.io/badge/Problems%20Solved-186-blue?style=for-the-badge&logo=codeforces)](./problems)
+[![Total Submissions](https://img.shields.io/badge/Total%20Solutions-273-brightgreen?style=for-the-badge)](./problems)
 
 [![Easy](https://img.shields.io/badge/Easy-60-28a745?style=flat-square)]()
-[![Medium](https://img.shields.io/badge/Medium-87-ffc107?style=flat-square)]()
+[![Medium](https://img.shields.io/badge/Medium-88-ffc107?style=flat-square)]()
 [![Hard](https://img.shields.io/badge/Hard-38-dc3545?style=flat-square)]()
 [![Automated Sync](https://img.shields.io/badge/Instant%20Sync-Active-success?style=flat-square&logo=githubactions&logoColor=white)]()
 
@@ -197,6 +197,7 @@ An automated repository synchronizing all my LeetCode submissions with real-time
 | 3863 | [Minimum Operations to Sort a String](./problems/3863-minimum-operations-to-sort-a-string) | 🟡 Medium | [`solution_1.java`](./problems/3863-minimum-operations-to-sort-a-string/solution_1.java), [`solution_2.java`](./problems/3863-minimum-operations-to-sort-a-string/solution_2.java) |
 | 3870 | [Count Commas in Range](./problems/3870-count-commas-in-range) | 🟢 Easy | [`solution_1.java`](./problems/3870-count-commas-in-range/solution_1.java) |
 | 3871 | [Count Commas in Range II](./problems/3871-count-commas-in-range-ii) | 🟡 Medium | [`solution_1.java`](./problems/3871-count-commas-in-range-ii/solution_1.java), [`solution_2.java`](./problems/3871-count-commas-in-range-ii/solution_2.java) |
+| 3872 | [Longest Arithmetic Sequence After Changing At Most One Element](./problems/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) | 🟡 Medium | [`solution_1.java`](./problems/3872-longest-arithmetic-sequence-after-changing-at-most-one-element/solution_1.java) |
 | 3875 | [Construct Uniform Parity Array I](./problems/3875-construct-uniform-parity-array-i) | 🟢 Easy | [`solution_1.java`](./problems/3875-construct-uniform-parity-array-i/solution_1.java), [`solution_2.java`](./problems/3875-construct-uniform-parity-array-i/solution_2.java) |
 | 3876 | [Construct Uniform Parity Array II](./problems/3876-construct-uniform-parity-array-ii) | 🟡 Medium | [`solution_1.java`](./problems/3876-construct-uniform-parity-array-ii/solution_1.java), [`solution_2.java`](./problems/3876-construct-uniform-parity-array-ii/solution_2.java), [`solution_3.java`](./problems/3876-construct-uniform-parity-array-ii/solution_3.java), [`solution_4.java`](./problems/3876-construct-uniform-parity-array-ii/solution_4.java), [`solution_5.java`](./problems/3876-construct-uniform-parity-array-ii/solution_5.java) |
 | 3882 | [Minimum XOR Path in a Grid](./problems/3882-minimum-xor-path-in-a-grid) | 🟡 Medium | [`solution_1.java`](./problems/3882-minimum-xor-path-in-a-grid/solution_1.java) |
