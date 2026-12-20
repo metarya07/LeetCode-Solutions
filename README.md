@@ -3,11 +3,11 @@
 <div align="center">
 
 [![LeetCode Profile](https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Metarya/)
-[![Total Solved](https://img.shields.io/badge/Problems%20Solved-188-blue?style=for-the-badge&logo=codeforces)](./problems)
-[![Total Submissions](https://img.shields.io/badge/Total%20Solutions-276-brightgreen?style=for-the-badge)](./problems)
+[![Total Solved](https://img.shields.io/badge/Problems%20Solved-189-blue?style=for-the-badge&logo=codeforces)](./problems)
+[![Total Submissions](https://img.shields.io/badge/Total%20Solutions-277-brightgreen?style=for-the-badge)](./problems)
 
 [![Easy](https://img.shields.io/badge/Easy-61-28a745?style=flat-square)]()
-[![Medium](https://img.shields.io/badge/Medium-88-ffc107?style=flat-square)]()
+[![Medium](https://img.shields.io/badge/Medium-89-ffc107?style=flat-square)]()
 [![Hard](https://img.shields.io/badge/Hard-39-dc3545?style=flat-square)]()
 [![Automated Sync](https://img.shields.io/badge/Instant%20Sync-Active-success?style=flat-square&logo=githubactions&logoColor=white)]()
 
@@ -126,6 +126,7 @@ An automated repository synchronizing all my LeetCode submissions with real-time
 | 2089 | [Find Target Indices After Sorting Array](./problems/2089-find-target-indices-after-sorting-array) | 🟢 Easy | [`solution_1.java`](./problems/2089-find-target-indices-after-sorting-array/solution_1.java), [`solution_2.java`](./problems/2089-find-target-indices-after-sorting-array/solution_2.java) |
 | 2091 | [Removing Minimum and Maximum From Array](./problems/2091-removing-minimum-and-maximum-from-array) | 🟡 Medium | [`solution_1.java`](./problems/2091-removing-minimum-and-maximum-from-array/solution_1.java), [`solution_2.java`](./problems/2091-removing-minimum-and-maximum-from-array/solution_2.java) |
 | 2097 | [Valid Arrangement of Pairs](./problems/2097-valid-arrangement-of-pairs) | 🔴 Hard | [`solution_1.java`](./problems/2097-valid-arrangement-of-pairs/solution_1.java) |
+| 2104 | [Sum of Subarray Ranges](./problems/2104-sum-of-subarray-ranges) | 🟡 Medium | [`solution_1.java`](./problems/2104-sum-of-subarray-ranges/solution_1.java) |
 | 2124 | [Check if All A's Appears Before All B's](./problems/2124-check-if-all-as-appears-before-all-bs) | 🟢 Easy | [`solution_1.java`](./problems/2124-check-if-all-as-appears-before-all-bs/solution_1.java) |
 | 2213 | [Longest Substring of One Repeating Character](./problems/2213-longest-substring-of-one-repeating-character) | 🔴 Hard | [`solution_1.java`](./problems/2213-longest-substring-of-one-repeating-character/solution_1.java) |
 | 2243 | [Calculate Digit Sum of a String](./problems/2243-calculate-digit-sum-of-a-string) | 🟢 Easy | [`solution_1.java`](./problems/2243-calculate-digit-sum-of-a-string/solution_1.java) |
