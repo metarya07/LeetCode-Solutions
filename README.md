@@ -3,10 +3,10 @@
 <div align="center">
 
 [![LeetCode Profile](https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Metarya/)
-[![Total Solved](https://img.shields.io/badge/Problems%20Solved-190-blue?style=for-the-badge&logo=codeforces)](./problems)
-[![Total Submissions](https://img.shields.io/badge/Total%20Solutions-279-brightgreen?style=for-the-badge)](./problems)
+[![Total Solved](https://img.shields.io/badge/Problems%20Solved-191-blue?style=for-the-badge&logo=codeforces)](./problems)
+[![Total Submissions](https://img.shields.io/badge/Total%20Solutions-280-brightgreen?style=for-the-badge)](./problems)
 
-[![Easy](https://img.shields.io/badge/Easy-61-28a745?style=flat-square)]()
+[![Easy](https://img.shields.io/badge/Easy-62-28a745?style=flat-square)]()
 [![Medium](https://img.shields.io/badge/Medium-89-ffc107?style=flat-square)]()
 [![Hard](https://img.shields.io/badge/Hard-40-dc3545?style=flat-square)]()
 [![Automated Sync](https://img.shields.io/badge/Instant%20Sync-Active-success?style=flat-square&logo=githubactions&logoColor=white)]()
@@ -177,6 +177,7 @@ An automated repository synchronizing all my LeetCode submissions with real-time
 | 3518 | [Smallest Palindromic Rearrangement II](./problems/3518-smallest-palindromic-rearrangement-ii) | 🔴 Hard | [`solution_1.java`](./problems/3518-smallest-palindromic-rearrangement-ii/solution_1.java) |
 | 3524 | [Find X Value of Array I](./problems/3524-find-x-value-of-array-i) | 🟡 Medium | [`solution_1.java`](./problems/3524-find-x-value-of-array-i/solution_1.java), [`solution_2.java`](./problems/3524-find-x-value-of-array-i/solution_2.java) |
 | 3525 | [Find X Value of Array II](./problems/3525-find-x-value-of-array-ii) | 🔴 Hard | [`solution_1.java`](./problems/3525-find-x-value-of-array-ii/solution_1.java) |
+| 3545 | [Minimum Deletions for At Most K Distinct Characters](./problems/3545-minimum-deletions-for-at-most-k-distinct-characters) | 🟢 Easy | [`solution_1.java`](./problems/3545-minimum-deletions-for-at-most-k-distinct-characters/solution_1.java) |
 | 3550 | [Smallest Index With Digit Sum Equal to Index](./problems/3550-smallest-index-with-digit-sum-equal-to-index) | 🟢 Easy | [`solution_1.java`](./problems/3550-smallest-index-with-digit-sum-equal-to-index/solution_1.java), [`solution_2.java`](./problems/3550-smallest-index-with-digit-sum-equal-to-index/solution_2.java), [`solution_3.java`](./problems/3550-smallest-index-with-digit-sum-equal-to-index/solution_3.java) |
 | 3551 | [Minimum Swaps to Sort by Digit Sum](./problems/3551-minimum-swaps-to-sort-by-digit-sum) | 🟡 Medium | [`solution_1.java`](./problems/3551-minimum-swaps-to-sort-by-digit-sum/solution_1.java) |
 | 3561 | [Resulting String After Adjacent Removals](./problems/3561-resulting-string-after-adjacent-removals) | 🟡 Medium | [`solution_1.java`](./problems/3561-resulting-string-after-adjacent-removals/solution_1.java) |
