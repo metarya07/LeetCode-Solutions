@@ -3,11 +3,11 @@
 <div align="center">
 
 [![LeetCode Profile](https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Metarya/)
-[![Total Solved](https://img.shields.io/badge/Problems%20Solved-192-blue?style=for-the-badge&logo=codeforces)](./problems)
-[![Total Submissions](https://img.shields.io/badge/Total%20Solutions-281-brightgreen?style=for-the-badge)](./problems)
+[![Total Solved](https://img.shields.io/badge/Problems%20Solved-193-blue?style=for-the-badge&logo=codeforces)](./problems)
+[![Total Submissions](https://img.shields.io/badge/Total%20Solutions-282-brightgreen?style=for-the-badge)](./problems)
 
 [![Easy](https://img.shields.io/badge/Easy-62-28a745?style=flat-square)]()
-[![Medium](https://img.shields.io/badge/Medium-89-ffc107?style=flat-square)]()
+[![Medium](https://img.shields.io/badge/Medium-90-ffc107?style=flat-square)]()
 [![Hard](https://img.shields.io/badge/Hard-41-dc3545?style=flat-square)]()
 [![Automated Sync](https://img.shields.io/badge/Instant%20Sync-Active-success?style=flat-square&logo=githubactions&logoColor=white)]()
 
@@ -58,6 +58,7 @@ An automated repository synchronizing all my LeetCode submissions with real-time
 | 242 | [Valid Anagram](./problems/0242-valid-anagram) | 🟢 Easy | [`solution_1.java`](./problems/0242-valid-anagram/solution_1.java) |
 | 283 | [Move Zeroes](./problems/0283-move-zeroes) | 🟢 Easy | [`solution_1.java`](./problems/0283-move-zeroes/solution_1.java) |
 | 301 | [Remove Invalid Parentheses](./problems/0301-remove-invalid-parentheses) | 🔴 Hard | [`solution_1.java`](./problems/0301-remove-invalid-parentheses/solution_1.java), [`solution_2.java`](./problems/0301-remove-invalid-parentheses/solution_2.java) |
+| 319 | [Bulb Switcher](./problems/0319-bulb-switcher) | 🟡 Medium | [`solution_1.java`](./problems/0319-bulb-switcher/solution_1.java) |
 | 448 | [Find All Numbers Disappeared in an Array](./problems/0448-find-all-numbers-disappeared-in-an-array) | 🟢 Easy | [`solution_1.java`](./problems/0448-find-all-numbers-disappeared-in-an-array/solution_1.java) |
 | 453 | [Minimum Moves to Equal Array Elements](./problems/0453-minimum-moves-to-equal-array-elements) | 🟡 Medium | [`solution_1.java`](./problems/0453-minimum-moves-to-equal-array-elements/solution_1.java), [`solution_2.java`](./problems/0453-minimum-moves-to-equal-array-elements/solution_2.java) |
 | 462 | [Minimum Moves to Equal Array Elements II](./problems/0462-minimum-moves-to-equal-array-elements-ii) | 🟡 Medium | [`solution_1.java`](./problems/0462-minimum-moves-to-equal-array-elements-ii/solution_1.java), [`solution_2.java`](./problems/0462-minimum-moves-to-equal-array-elements-ii/solution_2.java) |
