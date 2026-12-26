@@ -3,10 +3,10 @@
 <div align="center">
 
 [![LeetCode Profile](https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Metarya/)
-[![Total Solved](https://img.shields.io/badge/Problems%20Solved-194-blue?style=for-the-badge&logo=codeforces)](./problems)
-[![Total Submissions](https://img.shields.io/badge/Total%20Solutions-283-brightgreen?style=for-the-badge)](./problems)
+[![Total Solved](https://img.shields.io/badge/Problems%20Solved-195-blue?style=for-the-badge&logo=codeforces)](./problems)
+[![Total Submissions](https://img.shields.io/badge/Total%20Solutions-284-brightgreen?style=for-the-badge)](./problems)
 
-[![Easy](https://img.shields.io/badge/Easy-62-28a745?style=flat-square)]()
+[![Easy](https://img.shields.io/badge/Easy-63-28a745?style=flat-square)]()
 [![Medium](https://img.shields.io/badge/Medium-91-ffc107?style=flat-square)]()
 [![Hard](https://img.shields.io/badge/Hard-41-dc3545?style=flat-square)]()
 [![Automated Sync](https://img.shields.io/badge/Instant%20Sync-Active-success?style=flat-square&logo=githubactions&logoColor=white)]()
@@ -202,6 +202,7 @@ An automated repository synchronizing all my LeetCode submissions with real-time
 | 3738 | [Longest Non-Decreasing Subarray After Replacing at Most One Element](./problems/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) | 🟡 Medium | [`solution_1.java`](./problems/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/solution_1.java) |
 | 3789 | [Minimum Cost to Acquire Required Items](./problems/3789-minimum-cost-to-acquire-required-items) | 🟡 Medium | [`solution_1.java`](./problems/3789-minimum-cost-to-acquire-required-items/solution_1.java) |
 | 3841 | [Palindromic Path Queries in a Tree](./problems/3841-palindromic-path-queries-in-a-tree) | 🔴 Hard | [`solution_1.java`](./problems/3841-palindromic-path-queries-in-a-tree/solution_1.java) |
+| 3842 | [Toggle Light Bulbs](./problems/3842-toggle-light-bulbs) | 🟢 Easy | [`solution_1.java`](./problems/3842-toggle-light-bulbs/solution_1.java) |
 | 3863 | [Minimum Operations to Sort a String](./problems/3863-minimum-operations-to-sort-a-string) | 🟡 Medium | [`solution_1.java`](./problems/3863-minimum-operations-to-sort-a-string/solution_1.java), [`solution_2.java`](./problems/3863-minimum-operations-to-sort-a-string/solution_2.java) |
 | 3870 | [Count Commas in Range](./problems/3870-count-commas-in-range) | 🟢 Easy | [`solution_1.java`](./problems/3870-count-commas-in-range/solution_1.java) |
 | 3871 | [Count Commas in Range II](./problems/3871-count-commas-in-range-ii) | 🟡 Medium | [`solution_1.java`](./problems/3871-count-commas-in-range-ii/solution_1.java), [`solution_2.java`](./problems/3871-count-commas-in-range-ii/solution_2.java) |
