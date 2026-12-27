@@ -3,10 +3,10 @@
 <div align="center">
 
 [![LeetCode Profile](https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Metarya/)
-[![Total Solved](https://img.shields.io/badge/Problems%20Solved-195-blue?style=for-the-badge&logo=codeforces)](./problems)
-[![Total Submissions](https://img.shields.io/badge/Total%20Solutions-284-brightgreen?style=for-the-badge)](./problems)
+[![Total Solved](https://img.shields.io/badge/Problems%20Solved-196-blue?style=for-the-badge&logo=codeforces)](./problems)
+[![Total Submissions](https://img.shields.io/badge/Total%20Solutions-285-brightgreen?style=for-the-badge)](./problems)
 
-[![Easy](https://img.shields.io/badge/Easy-63-28a745?style=flat-square)]()
+[![Easy](https://img.shields.io/badge/Easy-64-28a745?style=flat-square)]()
 [![Medium](https://img.shields.io/badge/Medium-91-ffc107?style=flat-square)]()
 [![Hard](https://img.shields.io/badge/Hard-41-dc3545?style=flat-square)]()
 [![Automated Sync](https://img.shields.io/badge/Instant%20Sync-Active-success?style=flat-square&logo=githubactions&logoColor=white)]()
@@ -212,6 +212,7 @@ An automated repository synchronizing all my LeetCode submissions with real-time
 | 3882 | [Minimum XOR Path in a Grid](./problems/3882-minimum-xor-path-in-a-grid) | 🟡 Medium | [`solution_1.java`](./problems/3882-minimum-xor-path-in-a-grid/solution_1.java) |
 | 3884 | [First Matching Character From Both Ends](./problems/3884-first-matching-character-from-both-ends) | 🟢 Easy | [`solution_1.java`](./problems/3884-first-matching-character-from-both-ends/solution_1.java) |
 | 3886 | [Sum of Sortable Integers](./problems/3886-sum-of-sortable-integers) | 🔴 Hard | [`solution_1.java`](./problems/3886-sum-of-sortable-integers/solution_1.java), [`solution_2.java`](./problems/3886-sum-of-sortable-integers/solution_2.java) |
+| 3894 | [Traffic Signal Color](./problems/3894-traffic-signal-color) | 🟢 Easy | [`solution_1.java`](./problems/3894-traffic-signal-color/solution_1.java) |
 | 3903 | [Smallest Stable Index I](./problems/3903-smallest-stable-index-i) | 🟢 Easy | [`solution_1.java`](./problems/3903-smallest-stable-index-i/solution_1.java) |
 | 3904 | [Smallest Stable Index II](./problems/3904-smallest-stable-index-ii) | 🟡 Medium | [`solution_1.java`](./problems/3904-smallest-stable-index-ii/solution_1.java) |
 | 3934 | [Smallest Unique Subarray](./problems/3934-smallest-unique-subarray) | 🔴 Hard | [`solution_1.java`](./problems/3934-smallest-unique-subarray/solution_1.java) |
