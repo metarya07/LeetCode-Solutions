@@ -4,7 +4,7 @@
 
 [![LeetCode Profile](https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Metarya/)
 [![Total Solved](https://img.shields.io/badge/Problems%20Solved-197-blue?style=for-the-badge&logo=codeforces)](./problems)
-[![Total Submissions](https://img.shields.io/badge/Total%20Solutions-286-brightgreen?style=for-the-badge)](./problems)
+[![Total Submissions](https://img.shields.io/badge/Total%20Solutions-287-brightgreen?style=for-the-badge)](./problems)
 
 [![Easy](https://img.shields.io/badge/Easy-64-28a745?style=flat-square)]()
 [![Medium](https://img.shields.io/badge/Medium-92-ffc107?style=flat-square)]()
@@ -220,7 +220,7 @@ An automated repository synchronizing all my LeetCode submissions with real-time
 | 3946 | [Maximum Number of Items From Sale I](./problems/3946-maximum-number-of-items-from-sale-i) | 🟡 Medium | [`solution_1.java`](./problems/3946-maximum-number-of-items-from-sale-i/solution_1.java), [`solution_2.java`](./problems/3946-maximum-number-of-items-from-sale-i/solution_2.java) |
 | 3947 | [Maximum Number of Items From Sale II](./problems/3947-maximum-number-of-items-from-sale-ii) | 🟡 Medium | [`solution_1.java`](./problems/3947-maximum-number-of-items-from-sale-ii/solution_1.java), [`solution_2.java`](./problems/3947-maximum-number-of-items-from-sale-ii/solution_2.java) |
 | 3963 | [Create Grid With Exactly One Path](./problems/3963-create-grid-with-exactly-one-path) | 🟢 Easy | [`solution_1.java`](./problems/3963-create-grid-with-exactly-one-path/solution_1.java), [`solution_2.java`](./problems/3963-create-grid-with-exactly-one-path/solution_2.java) |
-| 3964 | [Minimum Lights to Illuminate a Road](./problems/3964-minimum-lights-to-illuminate-a-road) | 🟡 Medium | [`solution_1.java`](./problems/3964-minimum-lights-to-illuminate-a-road/solution_1.java) |
+| 3964 | [Minimum Lights to Illuminate a Road](./problems/3964-minimum-lights-to-illuminate-a-road) | 🟡 Medium | [`solution_1.java`](./problems/3964-minimum-lights-to-illuminate-a-road/solution_1.java), [`solution_2.java`](./problems/3964-minimum-lights-to-illuminate-a-road/solution_2.java) |
 | 3970 | [Shortest Path With At Most K Consecutive Identical Characters](./problems/3970-shortest-path-with-at-most-k-consecutive-identical-characters) | 🟡 Medium | [`solution_1.java`](./problems/3970-shortest-path-with-at-most-k-consecutive-identical-characters/solution_1.java) |
 | 3983 | [Subsequence After One Replacement](./problems/3983-subsequence-after-one-replacement) | 🟡 Medium | [`solution_1.java`](./problems/3983-subsequence-after-one-replacement/solution_1.java) |
 | 4014 | [Minimum Total Price After Applying Discounts](./problems/4014-minimum-total-price-after-applying-discounts) | 🟡 Medium | [`solution_1.java`](./problems/4014-minimum-total-price-after-applying-discounts/solution_1.java) |
