@@ -4,7 +4,7 @@
 
 [![LeetCode Profile](https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Metarya/)
 [![Total Solved](https://img.shields.io/badge/Problems%20Solved-199-blue?style=for-the-badge&logo=codeforces)](./problems)
-[![Total Submissions](https://img.shields.io/badge/Total%20Solutions-289-brightgreen?style=for-the-badge)](./problems)
+[![Total Submissions](https://img.shields.io/badge/Total%20Solutions-290-brightgreen?style=for-the-badge)](./problems)
 
 [![Easy](https://img.shields.io/badge/Easy-65-28a745?style=flat-square)]()
 [![Medium](https://img.shields.io/badge/Medium-92-ffc107?style=flat-square)]()
@@ -120,7 +120,7 @@ An automated repository synchronizing all my LeetCode submissions with real-time
 | 1961 | [Check If String Is a Prefix of Array](./problems/1961-check-if-string-is-a-prefix-of-array) | 🟢 Easy | [`solution_1.java`](./problems/1961-check-if-string-is-a-prefix-of-array/solution_1.java) |
 | 1992 | [Find All Groups of Farmland](./problems/1992-find-all-groups-of-farmland) | 🟡 Medium | [`solution_1.java`](./problems/1992-find-all-groups-of-farmland/solution_1.java), [`solution_2.java`](./problems/1992-find-all-groups-of-farmland/solution_2.java) |
 | 2029 | [Stone Game IX](./problems/2029-stone-game-ix) | 🟡 Medium | [`solution_1.java`](./problems/2029-stone-game-ix/solution_1.java) |
-| 2053 | [Kth Distinct String in an Array](./problems/2053-kth-distinct-string-in-an-array) | 🟢 Easy | [`solution_1.java`](./problems/2053-kth-distinct-string-in-an-array/solution_1.java) |
+| 2053 | [Kth Distinct String in an Array](./problems/2053-kth-distinct-string-in-an-array) | 🟢 Easy | [`solution_1.java`](./problems/2053-kth-distinct-string-in-an-array/solution_1.java), [`solution_2.java`](./problems/2053-kth-distinct-string-in-an-array/solution_2.java) |
 | 2058 | [Find the Minimum and Maximum Number of Nodes Between Critical Points](./problems/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points) | 🟡 Medium | [`solution_1.java`](./problems/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points/solution_1.java), [`solution_2.java`](./problems/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points/solution_2.java) |
 | 2060 | [Check if an Original String Exists Given Two Encoded Strings](./problems/2060-check-if-an-original-string-exists-given-two-encoded-strings) | 🔴 Hard | [`solution_1.java`](./problems/2060-check-if-an-original-string-exists-given-two-encoded-strings/solution_1.java), [`solution_2.java`](./problems/2060-check-if-an-original-string-exists-given-two-encoded-strings/solution_2.java) |
 | 2073 | [Time Needed to Buy Tickets](./problems/2073-time-needed-to-buy-tickets) | 🟢 Easy | [`solution_1.java`](./problems/2073-time-needed-to-buy-tickets/solution_1.java) |
