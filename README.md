@@ -4,7 +4,7 @@
 
 [![LeetCode Profile](https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Metarya/)
 [![Total Solved](https://img.shields.io/badge/Problems%20Solved-201-blue?style=for-the-badge&logo=codeforces)](./problems)
-[![Total Submissions](https://img.shields.io/badge/Total%20Solutions-293-brightgreen?style=for-the-badge)](./problems)
+[![Total Submissions](https://img.shields.io/badge/Total%20Solutions-294-brightgreen?style=for-the-badge)](./problems)
 
 [![Easy](https://img.shields.io/badge/Easy-67-28a745?style=flat-square)]()
 [![Medium](https://img.shields.io/badge/Medium-92-ffc107?style=flat-square)]()
@@ -56,7 +56,7 @@ An automated repository synchronizing all my LeetCode submissions with real-time
 | 232 | [Implement Queue using Stacks](./problems/0232-implement-queue-using-stacks) | 🟢 Easy | [`solution_1.java`](./problems/0232-implement-queue-using-stacks/solution_1.java) |
 | 238 | [Product of Array Except Self](./problems/0238-product-of-array-except-self) | 🟡 Medium | [`solution_1.java`](./problems/0238-product-of-array-except-self/solution_1.java) |
 | 242 | [Valid Anagram](./problems/0242-valid-anagram) | 🟢 Easy | [`solution_1.java`](./problems/0242-valid-anagram/solution_1.java) |
-| 278 | [First Bad Version](./problems/0278-first-bad-version) | 🟢 Easy | [`solution_1.java`](./problems/0278-first-bad-version/solution_1.java) |
+| 278 | [First Bad Version](./problems/0278-first-bad-version) | 🟢 Easy | [`solution_1.java`](./problems/0278-first-bad-version/solution_1.java), [`solution_2.java`](./problems/0278-first-bad-version/solution_2.java) |
 | 283 | [Move Zeroes](./problems/0283-move-zeroes) | 🟢 Easy | [`solution_1.java`](./problems/0283-move-zeroes/solution_1.java) |
 | 301 | [Remove Invalid Parentheses](./problems/0301-remove-invalid-parentheses) | 🔴 Hard | [`solution_1.java`](./problems/0301-remove-invalid-parentheses/solution_1.java), [`solution_2.java`](./problems/0301-remove-invalid-parentheses/solution_2.java) |
 | 319 | [Bulb Switcher](./problems/0319-bulb-switcher) | 🟡 Medium | [`solution_1.java`](./problems/0319-bulb-switcher/solution_1.java) |
